@@ -1,0 +1,59 @@
+<main class="inbox-shell">
+  <header class="inbox-header">
+    <div>
+      <p class="eyebrow">Clinic Inbox</p>
+      <h1>Open requests</h1>
+    </div>
+
+    <label class="department-control">
+      <span>Department</span>
+      <select [formControl]="selectedDepartment">
+        <option *ngFor="let department of departments" [ngValue]="department">
+          {{ department }}
+        </option>
+      </select>
+    </label>
+  </header>
+
+  <section class="request-panel" *ngIf="requests$ | async as requests">
+    <div class="panel-summary">
+      <strong>{{ requests.length }}</strong>
+      <span>open {{ requests.length === 1 ? 'request' : 'requests' }}</span>
+    </div>
+
+    <ul class="request-list" *ngIf="requests.length > 0; else emptyState">
+      <li class="request-row" *ngFor="let request of requests">
+        <div class="request-main">
+          <span class="request-id">{{ request.id }}</span>
+          <strong>Patient {{ request.patient_id }}</strong>
+          <span>Updated {{ request.updated_at | date: 'MMM d, h:mm a' }}</span>
+        </div>
+
+        <dl class="request-stats">
+          <div>
+            <dt>Open items</dt>
+            <dd>{{ request.open_item_count }}</dd>
+          </div>
+          <div>
+            <dt>Messages</dt>
+            <dd>{{ request.messages.length }}</dd>
+          </div>
+          <div>
+            <dt>Medications</dt>
+            <dd>{{ request.medications.join(', ') || '—' }}</dd>
+          </div>
+        </dl>
+
+        <ul class="message-list" *ngIf="request.messages.length > 0">
+          <li *ngFor="let msg of request.messages">{{ msg }}</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<ng-template #emptyState>
+  <div class="empty-state">
+    No open requests for this department.
+  </div>
+</ng-template>
