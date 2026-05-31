@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "external_item_id": "demo-derm-001",
+      "patient_id": "patient-ben",
+      "department": "Dermatology",
+      "status": "Open",
+      "message": "The rash looks worse after using the new cream.",
+      "medications": ["Hydrocortisone"]
+    }
+  ]
+}

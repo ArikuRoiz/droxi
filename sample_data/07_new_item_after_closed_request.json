@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "external_item_id": "demo-primary-003",
+      "patient_id": "patient-ada",
+      "department": "Primary",
+      "status": "Open",
+      "message": "I have a new question about dizziness after taking my medication.",
+      "medications": ["Lisinopril"]
+    }
+  ]
+}

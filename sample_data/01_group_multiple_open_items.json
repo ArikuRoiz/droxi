@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "external_item_id": "demo-primary-001",
+      "patient_id": "patient-ada",
+      "department": "Primary",
+      "status": "Open",
+      "message": "I need a refill for my blood pressure medication.",
+      "medications": ["Lisinopril"]
+    },
+    {
+      "external_item_id": "demo-primary-002",
+      "patient_id": "patient-ada",
+      "department": "Primary",
+      "status": "Open",
+      "message": "Can I take the refill at night instead of morning?",
+      "medications": ["Lisinopril"]
+    }
+  ]
+}

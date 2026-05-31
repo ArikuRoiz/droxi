@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "external_item_id": "demo-derm-001",
+      "patient_id": "patient-ben",
+      "department": "Radiology",
+      "status": "Open",
+      "message": "Please review the uploaded image; the rash may need imaging follow-up.",
+      "medications": ["Hydrocortisone"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "external_item_id": "demo-primary-002",
+      "patient_id": "patient-ada",
+      "department": "Primary",
+      "status": "Closed",
+      "message": "Can I take the refill at night instead of morning?",
+      "medications": ["Lisinopril"]
+    }
+  ]
+}

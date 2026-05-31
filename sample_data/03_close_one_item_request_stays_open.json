@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "external_item_id": "demo-primary-001",
+      "patient_id": "patient-ada",
+      "department": "Primary",
+      "status": "Closed",
+      "message": "I need a 90-day refill for my blood pressure medication.",
+      "medications": ["Lisinopril", "Hydrochlorothiazide"]
+    }
+  ]
+}
